@@ -1,0 +1,204 @@
+<!-- 1 CAPA -->
+<section class="slide" style="background:#1b2a33">
+  <div class="photo" style="inset:0;background-image:url(img/web/cover.jpg)"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,28,36,.94) 0%,rgba(16,28,36,.82) 42%,rgba(16,28,36,.15) 78%)"></div>
+  <div class="pad" style="width:660px;top:150px;color:#fff">
+    <div class="kicker" style="color:#C3D3AE">NASA Space Apps Challenge 2026 · Field Shift</div>
+    <h1 style="font-size:104px;margin-top:6px;color:#fff">RotaClima</h1>
+    <p class="sub" style="font-size:28px;color:#E9EEF0;margin-top:6px">Rotação de culturas inteligente para o clima.<br>Talhão por talhão.</p>
+    <p class="sub" style="margin-top:22px;max-width:580px;color:#C9D2D6">O que plantar em cada talhão, quando semear e quanto risco você corre, com dados de satélite e de clima da NASA.</p>
+    <div style="margin-top:34px;border-left:3px solid #E3B85C;padding-left:16px">
+      <p style="font-size:21px;font-weight:700">rotaclima10.streamlit.app</p>
+      <p style="font-size:16px;margin-top:4px;color:#C9D2D6">Mônica Hideco · Wellington Lacerda</p>
+    </div>
+  </div>
+  <div class="credit">Lavouras irrigadas em Perdizes (MG), vistas da Estação Espacial Internacional · Foto: NASA</div>
+</section>
+
+<!-- 2 DESAFIO -->
+<section class="slide">
+  <div class="pad" style="right:600px">
+    <div class="kicker">O desafio</div>
+    <h2>O clima mudou mais rápido que o calendário da fazenda</h2>
+  </div>
+  <ul class="list" style="position:absolute;left:64px;top:240px;width:580px">
+    <li><b>Chuvas fora do calendário</b><span>As chuvas começam mais tarde e os veranicos duram mais. A data de semeadura de décadas pode falhar.</span></li>
+    <li><b>Calor na pior hora</b><span>Dias muito quentes na floração e no enchimento de grãos derrubam a produção, mesmo com chuva.</span></li>
+    <li><b>Rotação por hábito</b><span>A maioria repete o plano da safra passada. O risco climático quase nunca é pesado talhão por talhão.</span></li>
+    <li style="border:0"><b>Dados grátis, mas difíceis</b><span>Os dados da NASA são abertos, mas espalhados em portais, formatos e siglas técnicas.</span></li>
+  </ul>
+  <div class="photo" style="left:700px;top:0;width:580px;height:720px;background-image:url(img/web/cracked.jpg)"></div>
+  <div class="frame" style="left:740px;top:430px;width:250px;height:250px;border:3px solid #fff;border-radius:6px"><div class="photo" style="inset:0;background-image:url(img/web/drought_sat.jpg);background-position:40% 45%"></div><div class="cap" style="font-size:11.5px">Seca no Brasil vista por satélite</div></div>
+  <div class="credit">Solo rachado: o_andras, CC BY-SA 4.0 · Satélite: NASA Earth Observatory</div>
+</section>
+
+<!-- 3 SOLUCAO -->
+<section class="slide">
+  <div class="photo" style="left:0;top:0;width:470px;height:720px;background-image:url(img/web/soyfarm.jpg);background-position:30% center"></div>
+  <div class="credit" style="left:12px;right:auto;width:440px">Lavoura de soja em Brasnorte (MT) · Marcelo Camargo/Agência Brasil, CC BY 3.0 BR</div>
+  <div class="pad" style="left:530px">
+    <div class="kicker">Nossa solução</div>
+    <h2>Uma decisão clara para cada talhão</h2>
+    <p class="sub">Dados da NASA + o que o produtor sabe da fazenda = a melhor rotação, explicada.</p>
+  </div>
+  <div style="position:absolute;left:530px;top:250px;width:686px;display:grid;grid-template-columns:1fr 1fr;gap:16px">
+    <div class="box"><h3>Dados da NASA, automáticos</h3><p>Clima diário, projeções até 2050, vegetação, umidade do solo e relevo do ponto da fazenda.</p></div>
+    <div class="box"><h3>O que o produtor informa</h3><p>Talhões no mapa, o que planta hoje, irrigação, preços e, se tiver, o pluviômetro.</p></div>
+  </div>
+  <div style="position:absolute;left:530px;top:420px;width:686px;font-size:13px;font-weight:700;letter-spacing:.14em;color:#6f7a80">O RESULTADO, PARA CADA TALHÃO</div>
+  <div style="position:absolute;left:530px;top:448px;width:686px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px">
+    <div class="box" style="padding:14px"><h3>O que plantar</h3><p style="font-size:14.5px">A rotação de 2 anos com melhor equilíbrio.</p></div>
+    <div class="box" style="padding:14px"><h3>Quando semear</h3><p style="font-size:14.5px">Datas de plantio e colheita.</p></div>
+    <div class="box" style="padding:14px"><h3>Qual o risco</h3><p style="font-size:14.5px">Chance de quebra de safra.</p></div>
+    <div class="box" style="padding:14px"><h3>Quanto rende</h3><p style="font-size:14.5px">Margem por hectare contra a rotação atual.</p></div>
+  </div>
+  <p style="position:absolute;left:530px;top:620px;width:686px;font-size:15px;color:#56636b">Cada recomendação vem com o <b>porquê</b> e os <b>riscos</b>, em linguagem simples. A decisão final é do produtor e do agrônomo.</p>
+</section>
+
+<!-- 4 TECNOLOGIA -->
+<section class="slide">
+  <div class="photo" style="left:0;top:0;width:400px;height:720px;background-image:url(img/web/smap.jpg);background-position:42% center"></div>
+  <div class="cap" style="bottom:34px">Satélite NASA SMAP: umidade do solo</div>
+  <div class="credit">Ilustração: NASA/JPL</div>
+  <div class="pad" style="left:450px">
+    <div class="kicker">Tecnologia</div>
+    <h2>Movido a dados abertos da NASA</h2>
+    <p class="sub">Satélites, modelos de clima e produtividades reais viram decisões no nível do talhão.</p>
+  </div>
+  <div style="position:absolute;left:450px;top:228px;width:770px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px">
+    <div class="box" style="padding:14px"><h3>NASA POWER</h3><p style="font-size:14.5px">Chuva, temperatura, sol e vento, dia a dia, desde 2001.</p></div>
+    <div class="box" style="padding:14px"><h3>NEX-GDDP-CMIP6</h3><p style="font-size:14.5px">Projeções do clima futuro para testar as rotações.</p></div>
+    <div class="box" style="padding:14px"><h3>MODIS NDVI</h3><p style="font-size:14.5px">Vigor da vegetação em cada talhão (250 m).</p></div>
+    <div class="box" style="padding:14px"><h3>NASA SMAP</h3><p style="font-size:14.5px">Umidade do solo na zona das raízes.</p></div>
+    <div class="box" style="padding:14px"><h3>NASA SRTM</h3><p style="font-size:14.5px">Altitude e declividade de cada talhão.</p></div>
+    <div class="box" style="padding:14px"><h3>NASA GIBS</h3><p style="font-size:14.5px">Imagens de satélite no mapa da fazenda.</p></div>
+    <div class="box" style="padding:14px"><h3>ISRIC SoilGrids</h3><p style="font-size:14.5px">Argila, pH e matéria orgânica estimados.</p></div>
+    <div class="box" style="padding:14px"><h3>GDHY · FAOSTAT</h3><p style="font-size:14.5px">Produtividades reais para validar o modelo.</p></div>
+  </div>
+  <div class="box" style="position:absolute;left:450px;top:560px;width:770px;padding:14px 18px;background:#F2EFE8"><p style="font-size:15px"><b>Software:</b> Python · Streamlit · pandas · NumPy · Plotly · Folium · balanço hídrico FAO-56 · publicado no Streamlit Community Cloud</p></div>
+</section>
+
+<!-- 5 COMO FUNCIONA -->
+<section class="slide">
+  <div class="pad">
+    <div class="kicker">Como funciona o site</div>
+    <h2>Quatro passos, do mapa ao relatório</h2>
+    <p class="sub">Abre no computador ou no celular, sem cadastro e sem instalar nada.</p>
+  </div>
+  <div style="position:absolute;left:64px;top:205px;width:1152px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+    <div><div class="frame" style="position:relative"><div class="bar"><i></i><i></i><i></i></div><img src="img/web/site_farm.jpg"></div>
+      <p style="margin-top:16px"><span class="num">1</span> <b style="font-size:19px;margin-left:6px">Minha fazenda</b></p><p style="font-size:15px;color:#56636b;margin-top:8px;line-height:1.45">Marque a sede, desenhe os talhões e diga o que planta hoje. Clima, solo, relevo e vegetação chegam sozinhos.</p></div>
+    <div><div class="frame" style="position:relative"><div class="bar"><i></i><i></i><i></i></div><img src="img/web/site_plant.jpg"></div>
+      <p style="margin-top:16px"><span class="num">2</span> <b style="font-size:19px;margin-left:6px">O que plantar</b></p><p style="font-size:15px;color:#56636b;margin-top:8px;line-height:1.45">Para cada talhão: a rotação, as datas, o risco de quebra e o ganho em dinheiro, com o porquê.</p></div>
+    <div><div class="frame" style="position:relative"><div class="bar"><i></i><i></i><i></i></div><img src="img/web/site_climate.jpg"></div>
+      <p style="margin-top:16px"><span class="num">3</span> <b style="font-size:19px;margin-left:6px">Clima da fazenda</b></p><p style="font-size:15px;color:#56636b;margin-top:8px;line-height:1.45">Chuva, evaporação, veranicos, calor e umidade do solo dos últimos 25 anos naquele ponto.</p></div>
+    <div><div class="frame" style="position:relative"><div class="bar"><i></i><i></i><i></i></div><img src="img/web/site_report.jpg"></div>
+      <p style="margin-top:16px"><span class="num">4</span> <b style="font-size:19px;margin-left:6px">Relatório</b></p><p style="font-size:15px;color:#56636b;margin-top:8px;line-height:1.45">Uma página em PDF para imprimir, levar ao agrônomo ou mandar pelo WhatsApp.</p></div>
+  </div>
+  <div class="box" style="position:absolute;left:64px;top:600px;width:1152px;padding:12px 18px;background:#FBF4E2"><p style="font-size:15px"><b>Ferramentas avançadas para o agrônomo:</b> mapa dos talhões · planejamento de rotação · comparação de estratégias · simulador climático · glossário e dados</p></div>
+  <div class="foot"><span>Capturas de tela do site rotaclima10.streamlit.app (fazenda de exemplo)</span><span>5</span></div>
+</section>
+
+<!-- 6 MOTOR -->
+<section class="slide">
+  <div class="pad">
+    <div class="kicker">Por dentro do cálculo</div>
+    <h2>Cada opção é testada em cada ano de clima real</h2>
+  </div>
+  <div style="position:absolute;left:64px;top:160px;width:1152px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px">
+    <div class="frame" style="position:relative;height:170px"><div class="photo" style="inset:0;background-image:url(img/web/corn.jpg)"></div><div class="cap">Milho</div></div>
+    <div class="frame" style="position:relative;height:170px"><div class="photo" style="inset:0;background-image:url(img/web/harvest.jpg)"></div><div class="cap">Soja</div></div>
+    <div class="frame" style="position:relative;height:170px"><div class="photo" style="inset:0;background-image:url(img/web/sorghum.jpg);background-position:center 60%"></div><div class="cap">Sorgo</div></div>
+    <div class="frame" style="position:relative;height:170px"><div class="photo" style="inset:0;background-image:url(img/web/sentinel.jpg)"></div><div class="cap">Lavouras vistas do espaço</div></div>
+  </div>
+  <div style="position:absolute;left:64px;top:360px;width:1152px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+    <div class="box"><div class="lbl">1 · COMBINA</div><p class="kpi">900+ rotações</p><p style="margin-top:6px">De 2 anos (verão + 2ª safra/inverno) com soja, milho, feijão, sorgo, girassol, trigo, aveia, braquiária, crotalária e mais.</p></div>
+    <div class="box"><div class="lbl">2 · SIMULA DIA A DIA</div><p class="kpi">24 anos</p><p style="margin-top:6px">Balanço hídrico diário FAO-56 no solo de cada talhão, com o clima da NASA: falta d’água, calor e geada.</p></div>
+    <div class="box"><div class="lbl">3 · DÁ NOTAS DE 0 A 100</div><p class="kpi">5 critérios</p><p style="margin-top:6px">Água, solo, pragas, risco e renda. O produtor escolhe a prioridade e o site explica a melhor opção.</p></div>
+  </div>
+  <div class="box" style="position:absolute;left:64px;top:610px;width:1152px;padding:12px 18px;background:#EDF1EA"><p style="font-size:15px"><b>Prova, não promessa:</b> o modelo é comparado com produtividades reais (GDHY, FAOSTAT) e diz onde é confiável e onde não é.</p></div>
+  <div class="credit dark">Fotos: Carlos Ebert (CC BY 2.0) · Roosevelt Pinheiro/ABr (CC BY 3.0 BR) · Steffen Bauer/saatpilot.de (CC BY 4.0) · ESA/Copernicus Sentinel-2 (CC BY-SA 3.0 IGO)</div>
+</section>
+
+<!-- 7 EXEMPLO -->
+<section class="slide">
+  <div class="pad">
+    <div class="kicker">Exemplo · fazenda demonstrativa em Rio Verde (GO), Cerrado</div>
+    <h2>Talhão 1 — Sede · 60 ha</h2>
+  </div>
+  <div class="frame" style="left:64px;top:150px;width:650px"><div class="bar"><i></i><i></i><i></i><span>rotaclima10.streamlit.app · O que plantar</span></div><img src="img/web/main_plant.jpg"></div>
+  <div style="position:absolute;left:780px;top:150px;width:436px;display:grid;gap:12px">
+    <div class="box" style="padding:12px 16px"><div class="lbl">Rotação de hoje</div><p style="font-size:16px">Soja → Milho 2ª → Soja → Milho 2ª</p></div>
+    <div class="box" style="padding:12px 16px;background:#EDF1EA;border-color:#9DB58A"><div class="lbl">RotaClima sugere</div><p style="font-size:16px;font-weight:700">Milho → Girassol → Soja → Sorgo</p></div>
+    <div class="box" style="padding:12px 16px"><div class="lbl">Risco de quebra (perda &gt; 30%)</div><p class="kpi"><span style="color:#4E7A3E">3%</span> <small>das safras, contra</small> <span style="color:#A3432F">15%</span></p></div>
+    <div class="box" style="padding:12px 16px"><div class="lbl">Falta d’água para as culturas</div><p class="kpi"><span style="color:#4E7A3E">4%</span> <small>da necessidade, contra</small> <span style="color:#A3432F">9%</span></p></div>
+    <div class="box" style="padding:12px 16px"><div class="lbl">Margem a mais que a rotação de hoje</div><p class="kpi" style="color:#4E7A3E">+US$ 75/ha <small>por ano</small></p></div>
+  </div>
+  <div class="box" style="position:absolute;left:780px;top:612px;width:436px;padding:10px 16px;background:#FBF4E2"><p style="font-size:14px"><b>Fazenda inteira (4 talhões, 215 ha):</b> mudança sugerida em 4 de 4 · ganho estimado de <b>+US$ 18.085</b>.</p></div>
+  <div class="credit dark" style="left:64px;right:auto">Talhões, solo e preços do exemplo são fictícios; o clima da NASA é real.</div>
+</section>
+
+<!-- 8 ESTRESSE -->
+<section class="slide">
+  <div class="photo" style="left:0;top:0;width:440px;height:720px;background-image:url(img/web/drought_sat.jpg);background-position:42% 50%"></div>
+  <div class="cap" style="bottom:34px">Anomalia de vegetação na seca do Brasil</div>
+  <div class="credit" style="left:12px;right:auto">Imagem: NASA Earth Observatory</div>
+  <div class="pad" style="left:500px">
+    <div class="kicker">Testes de estresse</div>
+    <h2>Volta no tempo e viagem até 2050</h2>
+    <p class="sub">Antes de arriscar a lavoura, o plano passa pela pior safra do passado e pelo clima do futuro.</p>
+  </div>
+  <div class="box" style="position:absolute;left:500px;top:250px;width:716px">
+    <h3>A pior safra recente</h3><p>O site repete a temporada mais seca do clima real da NASA no talhão. Talhão 1, safras 2024/25–2025/26: <b>580 mm</b> de chuva (normal: 1.093 mm).</p>
+    <div style="display:flex;gap:14px;margin-top:12px">
+      <div style="flex:1;background:#F5E6E1;border-radius:6px;padding:10px 14px"><div class="lbl">Rotação de hoje</div><p class="kpi" style="color:#A3432F">US$ 74<small>/ha/ano</small></p></div>
+      <div style="flex:1;background:#EDF1EA;border-radius:6px;padding:10px 14px"><div class="lbl">Rotação sugerida</div><p class="kpi" style="color:#4E7A3E">US$ 262<small>/ha/ano</small></p></div>
+    </div>
+  </div>
+  <div class="box" style="position:absolute;left:500px;top:480px;width:716px">
+    <h3>O clima do futuro e o simulador “e se”</h3><p>Cenários NASA NEX-GDDP-CMIP6 mostram se a rotação continua boa com mais calor. O simulador testa:</p>
+    <div style="margin-top:8px"><span class="tag">menos chuva</span><span class="tag">mais calor</span><span class="tag">atraso das chuvas</span><span class="tag">veranico</span><span class="tag">extremos de calor</span><span class="tag">limite de irrigação</span></div>
+    <p style="font-size:13px;color:#6f7a80;margin-top:6px">São hipóteses para planejar, não previsão do tempo.</p>
+  </div>
+</section>
+
+<!-- 9 CLIMA -->
+<section class="slide">
+  <div class="pad">
+    <div class="kicker">Clima da fazenda · NASA POWER + SMAP · Rio Verde (GO)</div>
+    <h2>25 anos de clima real no ponto da fazenda</h2>
+  </div>
+  <div class="frame" style="left:64px;top:150px;width:650px"><div class="bar"><i></i><i></i><i></i><span>rotaclima10.streamlit.app · Clima da fazenda</span></div><img src="img/web/main_climate.jpg"></div>
+  <div style="position:absolute;left:780px;top:150px;width:436px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <div class="box" style="padding:12px 16px"><div class="lbl">Chuva por ano</div><p class="kpi">1.289 mm</p></div>
+    <div class="box" style="padding:12px 16px"><div class="lbl">Evapotranspiração (ET0)</div><p class="kpi">1.528 mm</p></div>
+    <div class="box" style="padding:12px 16px;background:#F5E6E1"><div class="lbl">Balanço chuva − ET0</div><p class="kpi" style="color:#A3432F">−239 mm</p></div>
+    <div class="box" style="padding:12px 16px"><div class="lbl">Dias/ano acima de 35 °C</div><p class="kpi">26</p></div>
+    <div class="box" style="padding:12px 16px"><div class="lbl">Tendência (indicativa)</div><p class="kpi">+0,9 °C<small>/déc.</small></p></div>
+    <div class="box" style="padding:12px 16px"><div class="lbl">SMAP × POWER</div><p class="kpi">r = 0,73</p></div>
+  </div>
+  <div class="box" style="position:absolute;left:780px;top:520px;width:436px;padding:12px 16px;background:#E7EEF2"><p style="font-size:14.5px">De maio a setembro chove menos da metade do que evapora. Como a grade da NASA POWER (~55 km) suaviza a chuva local, o site aceita o <b>pluviômetro</b> e as <b>produtividades colhidas</b> na fazenda.</p></div>
+  <div class="foot"><span>Série diária NASA POWER 2001–2026 · umidade do solo NASA SMAP L4 (9 km)</span><span>9</span></div>
+</section>
+
+<!-- 10 IMPACTO -->
+<section class="slide">
+  <div class="photo" style="left:820px;top:0;width:460px;height:720px;background-image:url(img/web/soil.jpg);background-position:35% center"></div>
+  <div class="credit">Solo saudável em lavoura de soja · Foto: USDA NRCS</div>
+  <div class="pad" style="right:500px">
+    <div class="kicker">Por que importa</div>
+    <h2>Menos risco, mais água no solo, mais renda</h2>
+  </div>
+  <div style="position:absolute;left:64px;top:200px;width:710px;display:grid;grid-template-columns:1fr 1fr;gap:14px">
+    <div class="box"><h3>Para o produtor</h3><p>Uma resposta simples por talhão, com datas, risco e dinheiro, antes do plantio.</p></div>
+    <div class="box"><h3>Para o agrônomo</h3><p>A ciência por trás: dados, critérios, simulações e limitações à vista.</p></div>
+    <div class="box"><h3>Para o solo e a água</h3><p>Leguminosas, plantas de cobertura e raízes profundas protegem o solo e economizam água.</p></div>
+    <div class="box"><h3>Privacidade</h3><p>Os dados da fazenda ficam no navegador; o produtor baixa um arquivo e reabre quando quiser.</p></div>
+  </div>
+  <p style="position:absolute;left:64px;top:470px;width:710px;font-size:14px;color:#56636b"><b>Ferramenta de apoio à decisão.</b> Não substitui o engenheiro agrônomo, a análise de solo nem o zoneamento de risco climático (ZARC).</p>
+  <div style="position:absolute;left:64px;top:530px;width:710px;background:#26343E;color:#fff;border-radius:6px;padding:18px 22px">
+    <p style="font-size:16px;color:#C9D2D6">Acesse e planeje a próxima safra</p>
+    <p style="font-size:30px;font-weight:700;margin-top:2px">rotaclima10.streamlit.app</p>
+    <p style="font-size:15px;color:#C9D2D6;margin-top:6px">Mônica Hideco · Wellington Lacerda</p>
+  </div>
+</section>
