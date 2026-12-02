@@ -49,3 +49,9 @@ Lista completa, com licença, autor e link, em `fonte/img/credits.json`.
 - Sorgo: Steffen Bauer (saatpilot.de), CC BY 4.0.
 - Solo saudável: USDA NRCS, domínio público.
 - Capturas de tela: site RotaClima.
+
+## Vídeo
+
+`video/RotaClima_video.mp4`: vídeo de 2min32s, em Full HD, mostrando o site em uso (fazenda de exemplo de Rio Verde, GO), com narração em português em voz sintetizada (Microsoft Edge TTS, voz pt-BR-FranciscaNeural). O texto da narração está em `video/roteiro.md`.
+
+Para gerar de novo (em `video/fonte/`): `tts.py` cria os áudios a partir de `narr.json`, `record.py` grava a tela do site (Playwright + ffmpeg x11grab) e `edit.py` corta os trechos e junta com a narração.
